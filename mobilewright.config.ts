@@ -17,11 +17,11 @@ export default defineConfig({
   deviceId: "d5090796",
   //demo.fun.com.apis
 
-  // bundleId: "com.swaglabsmobileapp",
-  // installApps: "D:\\mobileWright\\apk\\Android.SauceLabs.Mobile.Sample.app.2.7.1.apk",
+  bundleId: "com.swaglabsmobileapp",
+  installApps: "D:\\mobileWright\\apk\\Android.SauceLabs.Mobile.Sample.app.2.7.1.apk",
    
-  bundleId:"com.wdiodemoapp",
-    installApps: "D:\\mobileWright\\apk\\Android-NativeDemoApp-0.4.0.apk",
+  // bundleId:"com.wdiodemoapp",
+  //   installApps: "D:\\mobileWright\\apk\\Android-NativeDemoApp-0.4.0.apk",
 
   // bundleId: "io.appium.android.apis",
   // installApps: "D:\\mobileWright\\apk\\ApiDemos.apk",
