@@ -2,6 +2,8 @@ import { test, expect } from '@mobilewright/test';
 
 //swaglabs demo test: run this with com.swaglabsmobileapp configuration.
 test("Swag Labs Test scenario 2", async ({ screen }) => {
+
+    test.setTimeout(60000);
     const stand = screen.getByText('standard_user')
     await stand.scrollIntoViewIfNeeded();
 

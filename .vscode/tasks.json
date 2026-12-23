@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Mobilewright: Run current file",
+      "type": "process",
+      "command": "npx",
+      "args": [
+        "mobilewright",
+        "test",
+        "${relativeFile}"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "test",
+      "problemMatcher": []
+    },
+    {
+      "label": "Mobilewright: Run full suite",
+      "type": "process",
+      "command": "npx",
+      "args": [
+        "mobilewright",
+        "test"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}
