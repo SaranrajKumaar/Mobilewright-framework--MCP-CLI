@@ -39,6 +39,9 @@ export default defineConfig({
   // bundleId: "io.appium.android.apis",
   // installApps: "D:\\mobileWright\\apk\\ApiDemos.apk",
 
+    // bundleId: "com.demo.lebyy",
+  // installApps: "D:\\mobileWright\\apk\\Lebyy-debug.apk",
+
 
   deviceName: /.*/,
   autoAppLaunch: false,
