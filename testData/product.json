@@ -1,0 +1,12 @@
+{
+  "productData": [
+    {
+      "productName": "API Testing Bootcamp",
+      "quantity": 1,
+      "price": "14.99",
+      "firstName": "Saran",
+      "lastName": "Raj",
+      "postalCode": "600001"
+    }
+  ]
+}
